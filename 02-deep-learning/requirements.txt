@@ -1,0 +1,19 @@
+# Core
+keras>=3.0
+tensorflow>=2.16
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+scipy>=1.11          # notebooks 08-09 (reading .mat files)
+pillow>=10.0         # notebooks 08-09 (reading images)
+
+# Jupyter
+jupyterlab>=4.0
+ipykernel>=6.0
+
+# Optional
+ucimlrepo>=0.0.7     # alternative automatic download of UCI datasets (notebooks 10 and 12)
+
+# Development / testing (scripts/smoke_test.py)
+nbformat>=5.9
+nbclient>=0.9
