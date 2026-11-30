@@ -1,0 +1,36 @@
+{
+  "dataset": "Oxford 102 Flowers (Nilsback and Zisserman, 2008)",
+  "image_size": 64,
+  "n_classes": 102,
+  "preprocessing": "resize shorter side then centre crop; Rescaling(1/255) inside the model",
+  "split": {
+    "kind": "own stratified split of all images",
+    "seed": 42,
+    "train": 4923,
+    "validation": 1633,
+    "test": 1633
+  },
+  "selected_model": "CNN + BatchNorm + Dropout",
+  "selection_rule": "highest validation top-1 accuracy",
+  "validation_top1": {
+    "MLP on pixels": 0.089,
+    "CNN": 0.473,
+    "CNN + BatchNorm + Dropout": 0.532
+  },
+  "test_top1": 0.5345988977342315,
+  "test_top1_95ci_wilson": [
+    0.510353356649013,
+    0.5586820403876862
+  ],
+  "test_top5": 0.7960808328230251,
+  "test_top5_95ci_wilson": [
+    0.7758548364923724,
+    0.8149171009809727
+  ],
+  "versions": {
+    "python": "3.11.0",
+    "keras": "3.15.1",
+    "backend": "tensorflow",
+    "numpy": "2.4.6"
+  }
+}
