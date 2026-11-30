@@ -1,0 +1,43 @@
+{
+  "dataset": "UCI Gene expression cancer RNA-Seq (Fiorini, 2016), DOI 10.24432/C5R88H, CC BY 4.0",
+  "preprocessing": "top 2000 genes by training variance, then z-scoring with training mean/std (arrays in preprocessing.npz)",
+  "split": {
+    "kind": "stratified 60/20/20",
+    "seed": 42,
+    "train": 481,
+    "validation": 160,
+    "test": 160
+  },
+  "k_main": 10,
+  "denoising_noise_std": 0.5,
+  "seeds": 3,
+  "validation_mse": {
+    "PCA": {
+      "2": 0.6890795066927361,
+      "5": 0.487069839049915,
+      "10": 0.414632308534197,
+      "20": 0.36416231435156377,
+      "50": 0.3113534984332676
+    },
+    "Autoencoder": {
+      "2": 0.47855811196716047,
+      "5": 0.4160513517039186,
+      "10": 0.3911141405052991,
+      "20": 0.37308410826260957,
+      "50": 0.36920118954262954
+    },
+    "Denoising autoencoder": {
+      "2": 0.47139145911290226,
+      "5": 0.41586690752134947,
+      "10": 0.3884277044449523,
+      "20": 0.36945760721205967,
+      "50": 0.36321336152913025
+    }
+  },
+  "versions": {
+    "python": "3.11.0",
+    "keras": "3.15.1",
+    "backend": "tensorflow",
+    "numpy": "2.4.6"
+  }
+}

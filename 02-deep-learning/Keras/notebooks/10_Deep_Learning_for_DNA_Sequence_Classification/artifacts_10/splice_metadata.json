@@ -1,0 +1,68 @@
+{
+  "dataset": "UCI Molecular Biology (Splice-junction Gene Sequences), DOI 10.24432/C5M888, CC BY 4.0",
+  "window": "60 nucleotides, positions -30..-1,+1..+30; junction between index 29 and 30 (0-based)",
+  "classes": [
+    "EI",
+    "IE",
+    "N"
+  ],
+  "encoding": "one-hot ACGT; ambiguity codes D, N, S, R as soft one-hot vectors",
+  "split": {
+    "primary": "grouped by gene group (text before the first hyphen of the instance name)",
+    "seed": 42,
+    "train": 1914,
+    "validation": 638,
+    "test": 638
+  },
+  "selected_architecture": "CNN + Flatten (position-aware)",
+  "selection_rule": "highest mean validation macro-F1 over seeds",
+  "ensemble_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "files": [
+    "splice_cnn_CNN_plus_Flatten_(position-aware)_seed42.keras",
+    "splice_cnn_CNN_plus_Flatten_(position-aware)_seed43.keras",
+    "splice_cnn_CNN_plus_Flatten_(position-aware)_seed44.keras",
+    "splice_cnn_CNN_plus_Flatten_(position-aware)_seed45.keras",
+    "splice_cnn_CNN_plus_Flatten_(position-aware)_seed46.keras"
+  ],
+  "validation_macro_f1_mean": {
+    "MLP on one-hot": 0.9175370877993684,
+    "CNN + global max pooling": 0.6988047946377544,
+    "CNN + Flatten (position-aware)": 0.9359326683657574
+  },
+  "test_ensemble": {
+    "accuracy": 0.9608150470219435,
+    "macro_f1": 0.9310781080753235,
+    "mcc": 0.9009518016183741
+  },
+  "test_ensemble_95ci": {
+    "accuracy": [
+      0.945141065830721,
+      0.9749216300940439
+    ],
+    "macro_f1": [
+      0.9021241919988336,
+      0.9572490286891246
+    ],
+    "mcc": [
+      0.8621778275174348,
+      0.937981189709142
+    ]
+  },
+  "test_pwm_baseline": {
+    "accuracy": 0.9592476489028213,
+    "macro_f1": 0.9287515332558424,
+    "mcc": 0.8973864611433103
+  },
+  "versions": {
+    "python": "3.11.0",
+    "keras": "3.15.1",
+    "backend": "tensorflow",
+    "numpy": "2.4.6"
+  }
+}
