@@ -1,0 +1,79 @@
+{
+  "dataset": "UCI Yeast (Nakai, 1991), CC BY 4.0",
+  "class_order": [
+    "CYT",
+    "NUC",
+    "MIT",
+    "ME3",
+    "ME2",
+    "ME1",
+    "EXC",
+    "VAC",
+    "POX",
+    "ERL"
+  ],
+  "feature_order": [
+    "mcg",
+    "gvh",
+    "alm",
+    "mit",
+    "erl",
+    "pox",
+    "vac",
+    "nuc"
+  ],
+  "selected_model": "Class-weighted MLP",
+  "class_weights_used": {
+    "0": 0.6731739789363902,
+    "1": 0.699496833689997,
+    "2": 0.9307746360299664,
+    "3": 1.1316707230540846,
+    "4": 2.051327388532618,
+    "5": 2.2156868154370084,
+    "6": 2.4271632983632707,
+    "7": 2.5873647696154776,
+    "8": 3.2434333872241194,
+    "9": 7.0066169183860705
+  },
+  "split_sizes": {
+    "train": 1040,
+    "validation": 222,
+    "test": 222
+  },
+  "seed": 42,
+  "architecture": {
+    "hidden_units": [
+      32,
+      16
+    ],
+    "activation": "relu",
+    "output": "softmax"
+  },
+  "optimizer": {
+    "name": "Adam",
+    "learning_rate": 0.001
+  },
+  "test_metrics": {
+    "accuracy": 0.6126126126126126,
+    "macro_f1": 0.5829367377361724,
+    "weighted_f1": 0.6064507148367695,
+    "balanced_accuracy": 0.6256953653964523,
+    "mcc": 0.5057562199216032
+  },
+  "test_metric_95ci": {
+    "accuracy": [
+      0.5495495495495496,
+      0.6756756756756757
+    ],
+    "macro_f1": [
+      0.4674551287149448,
+      0.6651365787343478
+    ]
+  },
+  "versions": {
+    "python": "3.11.0",
+    "keras": "3.15.1",
+    "backend": "tensorflow",
+    "numpy": "2.4.6"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "dataset": "UCI Abalone (Nash et al., 1994), CC BY 4.0",
+  "target": "age_years = rings + 1.5",
+  "feature_order": [
+    "length",
+    "diameter",
+    "height",
+    "whole_weight",
+    "shucked_weight",
+    "viscera_weight",
+    "shell_weight",
+    "sex_F",
+    "sex_I",
+    "sex_M"
+  ],
+  "sex_onehot_columns": [
+    "sex_F",
+    "sex_I",
+    "sex_M"
+  ],
+  "rows_removed_for_height_zero": 2,
+  "selected_model": "MLP (Huber)",
+  "validation_mae": {
+    "OLS": 1.571096035903434,
+    "MLP (MSE)": 1.4692610856443167,
+    "MLP (Huber)": 1.4443798270850137
+  },
+  "huber_delta": 2.132543027536046,
+  "split_sizes": {
+    "train": 2923,
+    "validation": 626,
+    "test": 626
+  },
+  "seed": 42,
+  "test_metrics": {
+    "rmse": 2.198077010570567,
+    "mae": 1.494164710608534,
+    "medae": 1.0191173553466797,
+    "r2": 0.5530881907699868,
+    "within_1": 0.48881789137380194,
+    "within_2": 0.768370607028754
+  },
+  "conformal": {
+    "alpha": 0.1,
+    "half_width_years": 3.494217872619629,
+    "test_coverage": 0.9057507987220448
+  },
+  "versions": {
+    "python": "3.11.0",
+    "keras": "3.15.1",
+    "backend": "tensorflow",
+    "numpy": "2.4.6"
+  }
+}
